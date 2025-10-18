@@ -42,6 +42,7 @@ public class PlayerCollisions : MonoBehaviour
         }
         
     }
+    
 
     void OnCollisionEnter(Collision other){
         if(other.gameObject.tag=="Finish"){
@@ -51,6 +52,14 @@ public class PlayerCollisions : MonoBehaviour
             PlayerPrefs.SetInt("level",Application.loadedLevel-1);
 
             fx.playWinEffect();
+        }else{
+            bool isUpsideDown = player.transform.eulerAngles.x < -170 || player.transform.eulerAngles.x > 170;
+        	if(player.dir % 2 == 0 && other.transform.position.y < gameObject.transform.position.y && isUpsideDown){
+        		ui.setDeathPanelVisibility(true);
+            	player.speed=0;
+            	fx.playDeathEffect();
+            	hideSkins();
+            }
         }
     }
 

@@ -5,6 +5,39 @@ EditorUserSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 4
   m_ConfigSettings:
+    RecentlyUsedSceneGuid-0:
+      value: 5208070456515a5a5459547146220c444f164b282d717e682e2d1e67b6b26361
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 05000d5f55045a0b595f0a7448250744444f417c792e7663752a4c36e1e1326e
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 5a5757560101590a5d0c0e24427b5d44434e4c7a7b7a23677f2b4565b7b5353a
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 5257045255575d5808580e7541205e4444164979792c7235752f4962bbe2603d
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 5000515f540459590b580871157a0a44134f197f2f7a25647d2a1e64b2b2373e
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 0702005f03040a0d085a5b7a45210644154e1c7c747e776729704c63b1b96339
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 01060c5607025c0a0f0f5d2416210b44464f4029787a74337d7a1c66e6e3326b
+      flags: 0
+    RecentlyUsedSceneGuid-7:
+      value: 5a520654040d0d580f575b264922594446154d282f7d76687f7c4830b4b8626c
+      flags: 0
+    RecentlyUsedSceneGuid-8:
+      value: 06010d51010c5f0b5e575a7142745b44144e4a7f7f717068292f1832e1e36468
+      flags: 0
+    RecentlyUsedSceneGuid-9:
+      value: 5405020757040d0e5f0c5c7149210d444f4e4b7a7c7d20342e2b1c64b4e4613e
+      flags: 0
+    lightmappingBakingProfile:
+      value: 51
+      flags: 0
     vcSharedLogLevel:
       value: 0d5e400f0650
       flags: 0
@@ -13,7 +46,15 @@ EditorUserSettings:
   m_VCDebugCmd: 0
   m_VCDebugOut: 0
   m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 2
+  m_StandbyImportWorkerCount: 2
+  m_IdleImportWorkerShutdownDelay: 60000
   m_VCShowFailedCheckout: 1
   m_VCOverwriteFailedCheckoutAssets: 1
-  m_VCOverlayIcons: 1
+  m_VCProjectOverlayIcons: 1
+  m_VCHierarchyOverlayIcons: 1
+  m_VCOtherOverlayIcons: 1
   m_VCAllowAsyncUpdate: 0
+  m_VCScanLocalPackagesOnConnect: 1
+  m_ArtifactGarbageCollection: 1
+  m_CompressAssetsOnImport: 1

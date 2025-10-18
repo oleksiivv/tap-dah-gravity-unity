@@ -34,7 +34,10 @@ public class LevelUI : MonoBehaviour
     private bool alreadyShowed=false;
 
     void Start(){
-        Advertisement.Initialize(gameID,false);
+        QualitySettings.vSyncCount = 0; // Set vSyncCount to 0 so that using .targetFrameRate is enabled.
+        Application.targetFrameRate = 60;
+
+//        Advertisement.Initialize(gameID,false);
         
          RequestConfiguration requestConfiguration =
             new RequestConfiguration.Builder()
@@ -46,7 +49,7 @@ public class LevelUI : MonoBehaviour
             LoadLoadInterstitialAd();
 
             CreateBannerView();
-            LoadBannerAd();
+            //LoadBannerAd();
         });
     }
 
@@ -57,8 +60,8 @@ public class LevelUI : MonoBehaviour
 
         if(addCnt%3==0 && !alreadyShowed){
             //if(Advertisement.IsReady()){
-                Advertisement.Show("Interstitial_Android");
-                alreadyShowed=true;
+            //    Advertisement.Show("Interstitial_Android");
+            //    alreadyShowed=true;
             //}
         }
         addCnt++;
@@ -81,10 +84,10 @@ public class LevelUI : MonoBehaviour
     public void setDeathPanelVisibility(bool visible){
         deathPanel.SetActive(visible);
         if(visible){
-            if(addCnt%3==0 && !alreadyShowed){
+            if(addCnt%2==0 && !alreadyShowed){
                 if(! showIntersitionalAd()){
-                    Advertisement.Show("Interstitial_Android");
-                    alreadyShowed=true;
+                //    Advertisement.Show("Interstitial_Android");
+                //    alreadyShowed=true;
                 }
             }
             addCnt++;
@@ -94,9 +97,9 @@ public class LevelUI : MonoBehaviour
         winPanel.SetActive(visible);
 
         if(visible){
-            if(addCnt%3==0 && !alreadyShowed){
+            if(addCnt%2==0 && !alreadyShowed){
                 if(! showIntersitionalAd()){
-                    Advertisement.Show("Interstitial_Android");
+                //    Advertisement.Show("Interstitial_Android");
                     alreadyShowed=true;
                 }
             }
@@ -122,7 +125,7 @@ public class LevelUI : MonoBehaviour
 
 
     public void rate(){
-        Application.OpenURL("https://play.google.com/store/apps/details?id=com.EasyStreet.TapTapRun2");
+        Application.OpenURL("https://apps.apple.com/us/app/tap-dash-gravity/id1670496425");
     }
 
       AdRequest AdRequestBuild(){

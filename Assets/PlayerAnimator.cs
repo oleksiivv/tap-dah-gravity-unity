@@ -7,7 +7,7 @@ public class PlayerAnimator : MonoBehaviour
     private Animator anim;
     public GameObject[] skins;
 
-    void Start(){
+    void Awake(){
         foreach (var item in skins)
         {
             item.SetActive(false);

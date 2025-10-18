@@ -15,7 +15,7 @@ public class AudioController : MonoBehaviour
 
     void Start(){
 
-        Advertisement.Initialize(gameID,false);
+        //Advertisement.Initialize(gameID,false);
         //Advertisement.Banner.SetPosition (BannerPosition.BOTTOM_RIGHT);
 
         updateSound();
@@ -57,8 +57,8 @@ public class AudioController : MonoBehaviour
        // while (!Advertisement.IsReady ("Banner_Android")) {
        //     yield return new WaitForSeconds (0.5f);
        // }
-        Advertisement.Banner.SetPosition (BannerPosition.BOTTOM_RIGHT);
-        Advertisement.Banner.Show ("Banner_Android");
+        // Advertisement.Banner.SetPosition (BannerPosition.BOTTOM_RIGHT);
+        // Advertisement.Banner.Show ("Banner_Android");
     }
 
 

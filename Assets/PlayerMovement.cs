@@ -9,7 +9,9 @@ public class PlayerMovement : MonoBehaviour
     private RigidbodyConstraints rbStartConstraints;
 
     public float speed;
-    private int dir=1;
+
+    [HideInInspector]
+    public int dir=1;
 
     private bool started=false;
     public GameObject startPanel;
@@ -36,10 +38,12 @@ public class PlayerMovement : MonoBehaviour
 
 
     void OnCollisionEnter(Collision other){
+        Debug.Log("Entered " + other.gameObject.name);
+        
         CancelInvoke(nameof(changeGravity));
 
         rb.useGravity=false;
-        rb.velocity=Vector3.zero;
+        rb.linearVelocity=Vector3.zero;
         rb.constraints = RigidbodyConstraints.FreezeRotationZ;
     }
     
